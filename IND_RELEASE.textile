@@ -1,5 +1,1 @@
 IND_RELEASE:
-INDIA_RELEASE: v0.0.1
-Russia_RELEASE: v0.0.1
-Thailand_RELEASE: v0.0.1
-Ukraine_RELEASE: v0.0.1
